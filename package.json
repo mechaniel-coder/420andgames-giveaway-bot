@@ -1,0 +1,26 @@
+{
+  "name": "activity-giveaway-bot",
+  "version": "0.1.0",
+  "description": "Local Discord giveaway bot with activity-based tickets and voice speaking rewards",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy-commands": "node scripts/deploy-commands.js",
+    "probe-listening": "node scripts/probe-listening.js",
+    "diagnose-voice": "node scripts/diagnose-voice.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "better-sqlite3": "^12.8.0",
+    "discord.js": "^14.18.0",
+    "dotenv": "^17.3.1",
+    "opusscript": "^0.1.1",
+    "tweetnacl": "^1.0.3",
+    "zod": "^4.3.6"
+  }
+}
